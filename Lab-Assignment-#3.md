@@ -59,11 +59,11 @@ A Show and Tell model is created for a Caption Generator technique. The output o
 
 **The screenshots of the show and tell model are as follows:**
 
-_The requirements of the show and tell model_
+The requirements of the show and tell model
 
 ![](https://github.com/koushikkatakam1995/CS5542_LabAssignments/blob/master/Lab_Assignment3/Documenation/Caption_Generator/Requirements.JPG)
 
-_The model functionality is described by the following snippet._
+The model functionality is described by the following snippet.
 
 ![](https://github.com/koushikkatakam1995/CS5542_LabAssignments/blob/master/Lab_Assignment3/Documenation/Caption_Generator/Model%20Functionality.JPG)
 
@@ -71,7 +71,7 @@ _The model functionality is described by the following snippet._
 * _feed_image_ function generally feeds an image to LSTM model for predicting the next word in the caption generation.
 * Along with the above two functions _inference_step_ function is available which is a softmax function implementation which is a final stage.
 
-_Next functionality is Beam size.The screenshot of the Beam score is as follows:_
+Next functionality is Beam size.The screenshot of the Beam score is as follows:
 
 ![](https://github.com/koushikkatakam1995/CS5542_LabAssignments/blob/master/Lab_Assignment3/Documenation/Caption_Generator/Beam%20Size.JPG)
 
@@ -79,7 +79,7 @@ _Next functionality is Beam size.The screenshot of the Beam score is as follows:
 
 _Next feture is BLEU score which generally determines a metric for evaluating the generated sentence which varies between 0 and 1._
 
-_The screenshot is as follows:_
+The screenshot is as follows:
 
 ![](https://github.com/koushikkatakam1995/CS5542_LabAssignments/blob/master/Lab_Assignment3/Documenation/Caption_Generator/BLEU%20Score.JPG)
 
@@ -90,15 +90,15 @@ _The screenshot is as follows:_
 
 **The screenshots of the techniques are as follows:**
 
-_The output of KM_clustering is as follows:_
+The output of KM_clustering is as follows:
 
 ![](https://github.com/koushikkatakam1995/CS5542_LabAssignments/blob/master/Lab_Assignment3/Documenation/Data_Analytics/output_km_clustering.JPG)
 
-_The output of EM_clustering is as follows:_
+The output of EM_clustering is as follows:
 
 ![](https://github.com/koushikkatakam1995/CS5542_LabAssignments/blob/master/Lab_Assignment3/Documenation/Data_Analytics/output_em_clustering.JPG)
 
-_The code snippet for the KM_clustering technique:_
+The code snippet for the KM_clustering technique:
 
 ![](https://github.com/koushikkatakam1995/CS5542_LabAssignments/blob/master/Lab_Assignment3/Documenation/Data_Analytics/km_Clustering-1.JPG)
 
