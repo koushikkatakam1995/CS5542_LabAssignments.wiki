@@ -6,7 +6,7 @@ Team – 5
 
 **Objectives:** 
 
-_There are two objectives of the Lab assignment 3:_
+There are two objectives of the Lab assignment 3:
  
 * Image Caption Generator
 * Data Analytics based on Unsupervised Learning
@@ -15,6 +15,7 @@ _There are two objectives of the Lab assignment 3:_
 **Technologies:**
 
 Pycharm – IDE for executing the python files
+
 IntelIJ - IDE for executing the Scala files
 
 
