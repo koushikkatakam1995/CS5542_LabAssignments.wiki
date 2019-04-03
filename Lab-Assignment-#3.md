@@ -76,7 +76,7 @@ The screenshot of the Beam score is as follows:
 
 * Beam size generally defines the number of captions to be generated for each image. From the above screenshot as beam size is 4, it generates 4 captions.
 
-_Next feture is BLEU score which generally determines a metric for evaluating the generated sentence which varies between 0 and 1._
+_Next feature is BLEU score which generally determines a metric for evaluating the generated sentence which varies between 0 and 1._
 
 The screenshot is as follows:
 
