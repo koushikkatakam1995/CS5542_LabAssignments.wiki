@@ -37,9 +37,9 @@ IntelIJ - IDE for executing the Scala files
 
 **Create your own Show and Tell Model using your dataset.**
 
-The dataset I have choosen is SBU. I have choosen SBU as it is flexible for accessing the data. The SBU dataset have a caption text file along with an image URL file which can be accessed easily.
+A Stony Brook University(SBU) dataset has been  choosen as it contains two files namely image data and text data. In the SBU dataset the image data is in the form of text data ehich contains urls and the captions data is in the form of text file. This dataset is choosen because accessing a text file is easier compared to any other files.
 
-The Screenshot of the dataset for the required keywords extracted is as follows:
+The caption data for the required keywords:
 
 ![](https://github.com/koushikkatakam1995/CS5542_LabAssignments/blob/master/Lab_Assignment1/Documentation/Screenshot%20(40).png)
 
@@ -52,10 +52,9 @@ A Show and Tell model is created for a Caption Generator technique. The output o
 
 **Sequence of steps required for show and tell model:**
 
-* Initially when the show and tell model is executed a .pb extension file is generated which contains the model parameters
-* Next step is that we have to train the model which needs the vocabulary file that contains all the words required in for the caption.
-* When the model is trained it is tested by giving an input image to the model.
-* The final captions are obtained.
+* A .pb file for the model is generated when the model is first executed which contains the model parameters
+* After creating a model we need to train the model with the necessary vocabulary file i.e., word count file.
+* After training the model, testing is done with different images and then captions are generated.
 
 **The screenshots of the show and tell model are as follows:**
 
@@ -67,15 +66,15 @@ The model functionality is described by the following snippet.
 
 ![](https://github.com/koushikkatakam1995/CS5542_LabAssignments/blob/master/Lab_Assignment3/Documenation/Caption_Generator/Model%20Functionality.JPG)
 
-* _load model_ function is used for loading the model using the os library. In case of any error that is handled by the catch block as an exception.
+* _load model_ function in the above screenshot is for loading the model. Try and catch block is used inorder to handle exceptions.
 * _feed_image_ function generally feeds an image to LSTM model for predicting the next word in the caption generation.
-* Along with the above two functions _inference_step_ function is available which is a softmax function implementation which is a final stage.
+* _inference_step_ function is available which is a softmax function implementation which is a final stage.
 
-Next functionality is Beam size.The screenshot of the Beam score is as follows:
+The screenshot of the Beam score is as follows:
 
 ![](https://github.com/koushikkatakam1995/CS5542_LabAssignments/blob/master/Lab_Assignment3/Documenation/Caption_Generator/Beam%20Size.JPG)
 
-* As per the picture beam_size is 4 i.e., four captions per image are predicted with various probabilities.
+* Beam size generally defines the number of captions to be generated for each image. From the above screenshot as beam size is 4, it generates 4 captions.
 
 _Next feture is BLEU score which generally determines a metric for evaluating the generated sentence which varies between 0 and 1._
 
@@ -85,8 +84,8 @@ The screenshot is as follows:
 
 **Sequence of steps for Data Analytics based on Unsupervised Learning**
 
-* Various Clustering techniques have been implemented in this section which includes KMeans and EM clustering.
-* Both represent the various clustering techniques when applied on unsupervised data clusters them accordingly.
+* The major goal is to implement various clustering techniques where we have been implemented KMeans and EM clustering.
+* This  is implemented on unsupervised data.
 
 **The screenshots of the techniques are as follows:**
 
@@ -107,4 +106,5 @@ The code snippet for the KM_clustering technique:
 
 ![](https://github.com/koushikkatakam1995/CS5542_LabAssignments/blob/master/Lab_Assignment3/Documenation/Data_Analytics/km_Clustering-2.JPG)
 
-* The code represents pushing the captions into a hash map and then clustering them accordingly, then storing the values in the form of csv file.
+* The code represents pushing the captions into a hash map.
+* After storing them into map respective clustering is done and results are stored in a csv file.
