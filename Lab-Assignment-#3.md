@@ -35,7 +35,12 @@ IntelIJ - IDE for executing the Scala files
 
 **Explanation of Objective-1:**
 
-**Create your own Show and Tell Model using your dataset.**
+Create your own Show and Tell Model using your dataset.
+
+Generate captions for your own dataset using theShow and Tellmodel.
+
+Report your accuracy in BLEU, CIDER, METEOR and ROGUE measures.
+
 
 A Stony Brook University(SBU) dataset has been  choosen as it contains two files namely image data and text data. In the SBU dataset the image data is in the form of text data ehich contains urls and the captions data is in the form of text file. This dataset is choosen because accessing a text file is easier compared to any other files.
 
