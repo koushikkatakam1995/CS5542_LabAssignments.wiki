@@ -87,6 +87,8 @@ The screenshot is as follows:
 
 ![](https://github.com/koushikkatakam1995/CS5542_LabAssignments/blob/master/Lab_Assignment3/Documenation/Caption_Generator/BLEU%20Score.JPG)
 
+**Explanation of Objective-2:**
+
 **Sequence of steps for Data Analytics based on Unsupervised Learning**
 
 * The major goal is to implement various clustering techniques where we have been implemented KMeans and EM clustering.
