@@ -33,6 +33,7 @@ Pycharm – IDE for executing the python files
 
 **Dataset:** We have used MSCOCO dataset for training the model. The image dataset is as follows
 
+
 ![](https://github.com/koushikkatakam1995/CS5542_LabAssignments/blob/master/Lab_Assignment4/Documentation/Dataset.png)
 
 We have used inception model, an image recognition model that attained greater than 78.1% accuracy on the ImageNet dataset.
